@@ -1,0 +1,170 @@
+%==============================================================================
+% Paper Research Methods: onderzoeksvoorstel
+%==============================================================================
+
+\documentclass{hogent-article}
+
+\usepackage{lipsum} % Voor vultekst
+\usepackage{biblatex}
+\usepackage{enumitem}
+
+% Invoegen bibliografiebestand
+\addbibresource{references.bib}
+
+% Informatie over de opleiding, het vak en soort opdracht
+\studyprogramme{Professionele bachelor toegepaste informatica}
+\course{Research Methods}
+\assignmenttype{Paper: Onderzoeksvoorstel}
+\academicyear{2024-2025}
+
+\title{5G slicing op het 5Genius netwerk van HOGENT en de beveiliging hiervan}
+
+\author{Gilles De Meerleer}
+\email{gilles.demeerleer@student.hogent.be}
+
+\author{Sem Demoen}
+\email{sem.demoen@student.hogent.be}
+
+
+\projectrepo{https://github.com/HoGentTIN/paper-research-methods-nl-24-25-rmdemeerleerdemoen}
+\specialisation{System \& Network Administrator}
+\keywords{5G, netwerkslicing, virtualisatie, cybersecurity}
+
+\begin{document}
+    \begin{abstract}
+        De recente uitrol van 5G-netwerken brengt niet alleen hogere snelheden en lagere latentie met zich mee, maar biedt ook de mogelijkheid om nieuwe netwerkarchitecturen zoals netwerkslicing te gebruiken. Hierbij wordt één fysiek netwerk opgesplitst in meerdere virtuele lagen of "slices", met elk hun eigen toepassing en eigenschappen. Aangezien dit concept nog redelijk nieuw is, ontstaan er kritische vragen over de beveiliging en isolatie van deze slices.
+        \newline 
+        
+        Dit onderzoek heeft als doel de meest voorkomende beveiligingsrisico’s in kaart te brengen die gepaard gaan met het gebruik van netwerkslicing in 5G-netwerken binnen organisaties. Daarnaast wordt onderzocht hoe deze risico’s kunnen worden aangepakt en op welke manier slicing zo veilig mogelijk kan worden geïmplementeerd in een netwerk zoals 5Genius. Als casus wordt het 5Genius-netwerk van HOGENT op campus Schoonmeersen onderzocht. 
+        \newline 
+        
+        Om een antwoord te kunnen geven op de onderzoeksvraag, werd er een literatuurstudie uitgevoerd naar de gekende dreigingen en de bestaande beveiligingsstrategieën voor deze technologie, aangevuld met een casestudy op het 5Genius-netwerk. 
+        \newline 
+        
+        Er wordt verwacht dat dit onderzoek kwetsbaarheden naar boven brengt op het gebied van slice-isolatie, en aantoont welke technieken het best gebruikt worden om deze kwetsbaarheden tegen te gaan en het mobiele netwerk op de campus beter te beveiligen. Deze studie draagt daarmee bij aan de verdere ontwikkeling van een veilig en betrouwbaar 5G-netwerkbeheer, wat van groot belang is voor organisaties die deze technologie willen inzetten.
+    \end{abstract}
+    
+    \tableofcontents
+    
+    \bigskip
+    
+    \section{Inleiding}%
+    \label{sec:inleiding}
+    De vijfde generatie mobiele netwerken, beter bekend als 5G, verandert volledig hoe we mobiele communicatie opzetten, gebruiken en beveiligen. In tegenstelling tot eerdere generaties van mobiele netwerken zoals 4G, die voornamelijk gericht waren op het verbeteren van de snelheid van het netwerk voor eindgebruikers, introduceert 5G een volledig modulair en flexibel netwerkmodel dat zich leent tot tal van nieuwe toepassingen zoals zelfrijdende voertuigen, Internet of Things (IoT) en slimme steden. \autocite{Xiang2016} Deze evolutie wordt voornamelijk mogelijk gemaakt door nieuwe technologieën waaronder netwerkslicing, waarbij één fysiek netwerk kan worden opgedeeld in meerdere virtuele delen, of “slices”. Elke slice kan worden geoptimaliseerd voor een specifieke toepassing met eigen prestatie-eisen, zoals bijvoorbeeld een hoge betrouwbaarheid of een lage latentie \autocite{Wu2022}
+    \newline 
+    In deze paper wordt onderzocht hoe 5G netwerkslicing kan worden toegepast binnen het 5Genius-netwerk op campus Schoonmeersen van HOGENT. Dit is een mobiel 5G netwerk dat werd opgezet voor onderwijs- en onderzoeksdoeleinden in samenwerking met het West-Vlaamse bedrijf Citymesh. \autocite{Citymesh2024} 
+    \newline 
+    De onderzoeksvraag van dit onderzoeksvoorstel luidt: Hoe kan 5G slicing veilig worden toegepast op het 5Genius-netwerk van HOGENT, en welke beveiligingsmaatregelen zijn noodzakelijk om slice-isolatie en integriteit van het netwerk te garanderen? Dit onderzoek richt zich op IT-professionals en systeem- en netwerkbeheerders die verantwoordelijk zijn voor het ontwerp, de implementatie en de beveiliging van 5G-netwerken. Om
+    de onderzoeksvraag te kunnen beantwoorden, moeten de volgende deelvragen gesteld
+    worden:
+   \begin{enumerate}[label=\Roman*.]
+    \item Wat is 5G netwerkslicing en hoe werkt het technisch?
+    \item Wat zijn toepassingen van 5G netwerkslicing op het campus netwerk?
+    \item Welke concrete risico’s vormt 5G netwerkslicing
+    voor het campusnetwerk?
+    \item Hoe kan 5G netwerkslicing op een veilige manier worden toegepast binnen het \newline 5Genius-netwerk van HOGENT?
+    
+    \end{enumerate}
+    \newline 
+    Het doel van dit onderzoek is om via een combinatie van een literatuurstudie en een case study op 5Genius een overzicht te leveren van de huidige beveiligingsuitdagingen en mogelijke use cases van netwerkslicing op het campusnetwerk. Het beoogde resultaat is een rapport dat aanbevelingen formuleert voor het veilig inzetten van slicing binnen een 5G netwerk. Op die manier draagt het onderzoek bij aan de verdere professionalisering en beveiliging van 5G-netwerken.
+    
+    \section{Literatuurstudie}%
+    \label{sec:literatuurstudie}
+    
+
+    \subsection*{Wat is 5G netwerkslicing en hoe werkt het technisch?}
+
+    Netwerkslicing is een technologie binnen 5G-netwerken die het mogelijk maakt om meerdere virtuele netwerken te creëren op een gedeelde fysieke infrastructuur. Hierbij functioneert elke slice als een zelfstandig end-to-end netwerk, afgestemd op de specifieke vereisten voor de betreffende slice. Er kan per slice gekozen worden waaraan er belang gehecht wordt. \autocite{Wu2022} Zo kunnen sommige slices bijvoorbeeld meer bandbreedte krijgen terwijl andere slices dan weer een lagere latentie kunnen gebruiken. De onderliggende technologieën, zoals Software Defined Networking (SDN) en Network Function Virtualization (NFV), zorgen ervoor dat deze slices flexibel, schaalbaar en programmeerbaar zijn. De architectuur van het netwerk is opgebouwd uit drie lagen: de resource-laag, de netwerk slice instantielaag en de service instantielaag.  \autocite{Alnaim2024}
+
+    \begin{figure}[h]
+    \centering
+    \includegraphics[width=0.7\linewidth]{img/layers.png}
+    \caption{Architectuur van netwerkslicing \autocite{Wu2022}}
+    \label{fig:network_slicing}
+    \end{figure}
+
+
+    \textbf{Resource-laag}, deze laag vormt de basis van het netwerk. Deze laag omvat netwerkbronnen en netwerkbeheerfuncties, met als doel het bedienen van de eindgebruiker die om diensten verzoekt. Netwerkbronnen bestaan uit opslag-, verwerkings- en \newline transmissieknooppunten. Daarnaast behoren ook functies zoals schakelen en routeren tot de netwerkbeheerfuncties. Deze componenten kunnen zowel logisch/virtueel als fysiek van aard zijn. Netwerkbronnen en netwerkbeheerfuncties kunnen afzonderlijk worden toegewezen aan één of meerdere netwerk-slices. \autocite{Wu2022}.
+    
+    \textbf{Netwerk slice instance-laag}, deze middelste laag bestaat uit slices, waarbij elke slice de netwerkcapaciteiten levert die vereist zijn door de service-instanties. Een slice kan direct functioneren bovenop de netwerkbronnen of boven op een andere slice, en kan één of meerdere service-instanties bedienen. Twee afzonderlijke slices kunnen op dezelfde fysieke infrastructuur draaien, waardoor ze middelen en netwerkfuncties delen. Het is echter ook mogelijk dat ze volledig zelfstandig opereren en geen resources moeten delen. Dit kan interessant zijn wanneer er meer performantie vereist wordt op de slice. \autocite{Olimid2020}.
+    
+    \textbf{Service instance-laag}, de bovenste laag beschrijft de diensten die aan klanten worden geleverd. Bij service-instanties zijn resourcebeheerfuncties gekoppeld aan specifieke resources en netwerkfuncties, waarbij elke functie toegewezen kan worden aan een apart beheerdomein. De functie voor netwerk-slicebeheer is verantwoordelijk voor het beheren van de volledige levenscyclus van een slice en staat in wisselwerking met andere beheersfuncties. De functie voor communicatiedienstbeheer beheert de levenscyclus van de dienst zelf en werkt hierbij samen met de slicebeheerfunctie.  \autocite{Wu2022}.
+
+    Binnen het 5G-ecosysteem onderscheiden netwerkslices zich door eigenschappen zoals automatisering, schaalbaarheid, betrouwbaarheid en elasticiteit van netwerkbronnen. Deze kenmerken maken netwerkslicing geschikt voor het gebruik in uiteenlopende sectoren met verschillende toepassingen, zoals gezondheidszorg, industrie, mobiliteit en onderwijs.  \autocite{Foukas2017}
+
+    \subsection*{ Wat zijn toepassingen van 5G netwerkslicing op het campus netwerk?}
+    Op een campusnetwerk zoals dat van HOGENT biedt 5G netwerkslicing tal van voordelen voor het efficiënt beheren en scheiden van uiteenlopende netwerkdiensten die op de campus nodig zijn. Zo kan er een slice worden ingericht die specifiek bedoeld is voor onderwijsactiviteiten, waarbij betrouwbaarheid en lage latentie cruciaal zijn voor real-time toepassingen zoals interactieve hoorcolleges. Parallel daaraan kan een andere slice dienen voor het IoT, bijvoorbeeld voor slimme sensoren die het beheer van de verschillende gebouwen op de campus automatiseren, denk aan HVAC-systemen, energieverbruik monitoren, CO₂-data verzamelen of toegangscontrole van de elektronische sloten. \autocite{Citymesh2024} Onderzoekslaboratoria van HOGENT, zoals het move-it-lab, kunnen bovendien profiteren van een slice met verhoogde bandbreedte en striktere beveiligingsmaatregelen, om gevoelige onderzoeksdata af te schermen van andere netwerkverkeer. \autocite{HOGENT2025} Door deze flexibiliteit is het mogelijk om uiteenlopende kwaliteitsniveaus en beleidsregels te implementeren, zonder fysieke scheiding van de netwerkinfrastructuur. Daarnaast kan slicing ook tijdelijke toepassingen ondersteunen, zoals openschooldagen, \newline conferenties of examens die op de campus plaatsvinden. In dergelijke situaties kunnen virtuele netwerken met verhoogde capaciteit en beveiliging snel worden geactiveerd en gedeactiveerd, naargelang de noden van het moment. Deze dynamiek maakt het campusnetwerk bijzonder responsief en schaalbaar. 
+
+    \subsection*{Welke risico’s vormt 5G  netwerkslicing voor het campusnetwerk?}
+    Ondanks de vele voordelen brengt 5G netwerkslicing ook nieuwe beveiligingsrisico’s met zich mee. Binnen de campuscontext is een van de grootste dreigingen slice-hopping, waarbij een kwaadwillige gebruiker tracht toegang te verkrijgen tot een slice waarvoor hij of zij geen rechten toegekend heeft. Dergelijke aanvallen kunnen leiden tot datalekken, serviceonderbrekingen of zelfs sabotage van kritieke diensten. Een andere belangrijke dreiging is resource starvation, waarbij een slice buitensporig veel netwerkbronnen verbruikt en zo de stabiliteit van andere slices in gevaar brengt. \autocite{Wu2022}
+
+    \subsection*{Hoe kan 5G netwerkslicing op een veilige manier worden toegepast binnen het 5Genius-netwerk van HOGENT?}
+    Om deze risico’s te beperken, zijn verschillende beveiligingsmaatregelen noodzakelijk. Ten eerste moet een strikte isolatie tussen slices worden afgedwongen, onder andere via hardwarematige virtualisatie, netwerksegmentatie en SDN-\-beleidsregels. 
+    SDN-beleidsregels, ook wel software defined networking policies genoemd, zijn regels die centraal worden gedefinieerd en geprogrammeerd binnen een SDN-omgeving om het gedrag van het netwerk te sturen en te beheren. Deze beleidsregels bepalen hoe netwerkverkeer wordt behandeld, bijvoorbeeld door het instellen van prioriteiten, beveiligingsmaatregelen, \newline toegangscontrole, routing, en bandbreedtebeheer. In een SDN-architectuur worden deze beleidsregels niet meer per individueel netwerkapparaat ingesteld, maar via een centrale SDN-controller. De controller vertaalt de beleidsregels naar concrete instructies voor de onderliggende netwerkapparatuur, zoals switches en routers. Dit maakt het mogelijk om snel en flexibel netwerkconfiguraties aan te passen en te automatiseren, afgestemd op de behoeften van applicaties en gebruikers. \autocite{Mahdi2023}
+
+    Daarnaast is het essentieel om gebruik te maken van robuuste authenticatie- en autorisatiemechanismen, zoals mutual TLS en tweefactorauthenticatie, vooral voor toegang tot slices met een hogere gevoeligheidsgraad. Mutual TLS is een authenticatie- en autorisatiesysteem dat gebruik maakt van private sleutels en digitale certificaten aan beide zijden van de communicatie om wederzijds vertrouwen te verifiëren. \autocite{Wang2023} Slice-activiteiten dienen continu gemonitord te worden met behulp van Security Information and Event Management (SIEM) systemen en anomaly detection, om afwijkend gedrag snel te detecteren en tegenmaatregelen te treffen.  \autocite{Wu2022}
+
+    Een belangrijk aandachtspunt binnen de beveiliging van 5G-netwerken is de sterke toename van mogelijke aanvalsvectoren, veroorzaakt door de groei van verbonden apparaten, netwerkmobiliteit en nieuwe technologieën zoals IoT en autonome voertuigen. \autocite{Xiang2016} Remote attacks zoals DDoS-aanvallen en misbruik van het GTP-protocol kunnen op afstand de beschikbaarheid van het netwerk ernstig verstoren, met name doordat netwerkfuncties vaak onvoldoende onderling geauthentiseerd worden. Local attacks richten zich op toegankelijke netwerken zoals \newline LAN/WLAN, waarbij aanvallen zoals spoofing of man-in-the-middle kunnen plaatsvinden via valse 5G-basisstations. Ten slotte zijn er physical attacks, waarbij fysieke toegang tot infrastructuur misbruikt wordt, bijvoorbeeld door het saboteren van basisstations. Uit een analyse van wereldwijde trends blijkt bovendien dat de belangrijkste dreigingen bestaan uit supply chain attacks, cyberspionage, en een gebrekkige scheiding tussen virtuele netwerkslices, wat kan leiden tot escalatie van kwetsbaarheden. De combinatie van deze factoren toont aan dat een diepgaande, meerlaagse beveiligingsstrategie essentieel is om de vertrouwelijkheid, integriteit en beschikbaarheid van 5G-diensten te waarborgen.  \autocite{Mohan2022}
+    
+    \section{Methodologie}%
+    \label{sec:methodologie}
+
+   In dit hoofdstuk beschrijven we de methodologie voor het onderzoek naar de beveiliging van private 5G-netwerken aan de hand van netwerkslicing binnen het kader van het 5Genius-project op de HOGENT-campus. De aanpak is gebaseerd op een iteratief proces dat vertrekt vanuit een combinatie van literatuuronderzoek, praktijkgerichte analyse, validatie met experten en samenvatting in een eindrapport. Het onderzoeksproces wordt uitgevoerd in vijf opeenvolgende fasen, met telkens duidelijke doelstellingen, concrete activiteiten, tastbare deliverables en een realistische timing.
+   
+   \textbf{De eerste fase} loopt tot en met lesweek 12 van semester 1 en resulteert in het onderzoeksvoorstel. In deze fase wordt de onderzoekscontext afgebakend en worden de onderzoeksvragen en doelstellingen geformuleerd. Vervolgens starten we een literatuurstudie op basis van gerichte zoektermen zoals ``5G netwerkslicing security``, ``private 5G threat models`` en "network isolation strategies". De bronnen worden geselecteerd uit betrouwbare wetenschappelijke databanken, en whitepapers van organisaties zoals Citymesh. We houden een overzicht bij in een spreadsheet met per publicatie een samenvatting van de geïdentificeerde dreigingen, de voorgestelde beveiligingsstrategieën, en de geschatte relevantie. Parallel beschrijven we de huidige situatie van het 5Genius-netwerk aan de hand van technische documentatie, slice-configuraties en netwerkarchitectuur. Deze fase mondt uit in twee deliverables: het formele onderzoeksvoorstel en een spreadsheet met de lijst van relevante literatuur.
+   
+   In de \textbf{tweede fase}, die loopt van week 1 tot week 6 van semester 2, verfijnen we het literatuuroverzicht (long list) en voeren we een requirement-analyse uit. Op basis van de literatuurlijst selecteren we vijftien sleutelpublicaties (short list), gekozen op relevantie, actualiteit en impact. Vervolgens voeren we een analyse uit waarbij we dreigingen classificeren volgens het CIA-model en hun impact/kans visualiseren in een matrix. Op basis van deze analyse stellen we een lijst op van vereisten voor het 5Genius-netwerk op vlak van beveiliging. Deze vereisten worden gevalideerd in een overlegmomenten met de promotor en het netwerkbeheerteam van HOGENT indien mogelijk. De deliverables van deze fase zijn een draftversie van het literatuuroverzicht, een gestructureerde lijst met vereisten en een visuele dreigingsmatrix.
+   
+   De \textbf{derde fase}, gepland in weken 7 tot en met 11, bestaat uit de implementatie van een proof of concept (PoC) en de uitvoering van een casestudy op een testomgeving gebaseerd op het 5Genius-netwerk. De testomgeving wordt opgebouwd met virtuele machines waarop een 5G emulator en een RAN-simulator draaien. We configureren minimaal drie slices met verschillende isolatieniveaus. Vervolgens definiëren we testscenario's zoals DoS-aanvallen, slice-hopping en slicing-overbelasting. Tijdens de experimenten verzamelen we data zoals latency, throughput, foutpercentages en netwerklogs. Met behulp van tools zoals Wireshark en Nmap analyseren we de impact van deze aanvallen op de afzonderlijke slices. Deze iteratieve experimenten worden na elke cyclus bijgestuurd op basis van de meetresultaten. De output van deze fase bestaat uit een volledige beschrijving van de proefopstelling, de verzamelde data en een analytisch rapport van de bevindingen.
+   
+   In de \textbf{vierde fase}, voorzien in weken 12 en 13, toetsen we onze voorlopige conclusies af. Dit gebeurt via twee gestructureerde feedbacksessies met experten van de IT-dienst van HOGENT en technische medewerkers van Citymesh. Op basis van hun input herzien we onze risicomatrix en gaan we na wat de belangrijkste knelpunten zijn. Daarnaast formuleren we aanbevelingen die opgesplitst worden in ``quick wins`` en langetermijnmaatregelen. De deliverables in deze fase zijn verslagen van de feedbacksessies, een geüpdatete risicomatrix en een voorlopige lijst met aanbevelingen.
+   
+   De \textbf{vijfde en laatste fase} bestaat uit het schrijven van het eindrapport en het voorbereiden van de eindpresentatie. In deze fase integreren we alle voorgaande deliverables in een samenhangend geheel. Het eindrapport bevat een samenvattend literatuuroverzicht, een beschrijving van de casestudy, een overzicht van de testresultaten en een uitgewerkt stappenplan met aanbevelingen voor de beveiliging van het 5Genius-netwerk. We besteden hierbij aandacht aan reproduceerbaarheid en overdraagbaarheid. Naast het rapport voorzien we een publiek toegankelijke GitHub-repository met de configuratiebestanden, scripts en datasets. Deze fase loopt tot en met week 15 van semester 2, met als deadline de laatste lesweek.
+   
+   \begin{figure*}[h]
+       \centering
+       \includegraphics[width=1\linewidth]{img/gantt-chart.png}
+       \caption{Tijdsplanning bachelorproef}
+       \label{fig:Gantt-chart}
+   \end{figure*}
+   
+   Elke fase bevat een ingebouwde buffer van één week om vertragingen op te vangen en bij te sturen. Bovendien sluiten we elke fase af met een korte retrospectieve om inzichten te verzamelen en het plan voor de volgende iteratie aan te passen. Door deze aanpak streven we naar een methodologisch sterk en praktisch relevant onderzoek dat ook bruikbaar is voor andere onderwijsinstellingen met soortgelijke 5G-implementaties.
+    
+    \section{Verwachte resultaten}%
+    \label{sec:verwachte-resultaten}
+    
+    Op basis van de literatuurstudie en de geplande methodologie verwachten we dat dit onderzoek verschillende concrete resultaten zal opleveren voor de beveiliging van 5G netwerkslicing in het 5Genius-netwerk van HOGENT.
+    
+    \subsection*{Identificatie van kwetsbaarheden}
+    We verwachten een gedetailleerd overzicht te kunnen presenteren van de belangrijkste beveiligingsrisico's specifiek voor netwerkslicing in een campusomgeving. Volgens de literatuur zullen dit waarschijnlijk kwetsbaarheden zijn op het gebied van slice-isolatie (zoals de mogelijkheid tot slice-hopping), resource management (zoals resource starvation), authenticatie tussen netwerkfuncties, en monitoring en detectie van anomalieën. Deze risico's zullen we visualiseren in een risicomatrix die de waarschijnlijkheid en impact van elke dreiging weergeeft, gebaseerd op zowel literatuurgegevens als onze testresultaten.
+    
+    \subsection*{Beveiligingsaanbevelingen}
+    Voor het 5Genius-netwerk verwachten we praktische aanbevelingen te kunnen formuleren, die we onderverdelen in technische, organisatorische en monitoringmaatregelen.
+    
+    Bij de technische maatregelen denken we aan de optimalisatie van SDN-beleidsregels voor betere slice-isolatie, de implementatie van mutual TLS voor authenticatie tussen netwerkfuncties, en de configuratie van QoS-limieten per slice om resource starvation te voorkomen.
+    
+    Op organisatorisch vlak zullen aanbevelingen zich richten op de ontwikkeling van een slice-beleid voor de campus, rolgebaseerd toegangsbeheer voor slicebeheer, en procedures voor incident response specifiek voor slicing-gerelateerde incidenten. Voor monitoring verwachten we aanbevelingen te kunnen doen voor SIEM-regels specifiek gericht op slicing.
+    
+    \subsection*{Proof of Concept resultaten}
+    Uit onze geplande tests met de 5G-emulator verwachten we data te verzamelen over de effectiviteit van verschillende isolatietechnieken die gebruikt kunnen worden bij netwerkslicing. We anticiperen op meetresultaten, die het verschil in impact van een DDoS-aanval op slices met verschillende isolatieniveaus zou kunnen tonen. Deze data zal ons toelaten om een afweging te maken tussen beveiligingsniveau en prestaties voor de verschillende slices in het 5Genius-netwerk.
+    
+    \subsection*{Use cases voor de campus}
+    Als bijresultaat verwachten we een set van concrete use cases te kunnen presenteren voor de toepassing van netwerkslicing op de HOGENT-campus. Voor elke use case zullen we de technische vereisten (zoals latentie, bandbreedte en beschikbaarheid), het benodigde beveiligingsniveau, en de aanbevolen slice-configuratie beschrijven.
+
+    \section{Discussie, verwachte conclusie}%
+    \label{sec:discussie-conclusie}
+    Na het in kaart brengen van de beveiligingsrisico’s van 5G netwerkslicing binnen het 5Genius-netwerk, verwachten we dat slice-isolatie inderdaad kwetsbaarheden vertoont, zoals slice-hopping. Daarnaast vormt resource starvation een reëel aandachtspunt bij een gebrekkige afbakening van Quality of Service (QoS). Met onze \newline proof-of-conceptexperimenten hopen we bij te dragen aan de beperking van zowel prestatie- als beveiligingsrisico’s, door middel van isolatietechnieken en strikte beleidsregels. Deze maatregelen gaan echter waarschijnlijk gepaard met een toename in configuratiecomplexiteit en een verhoogde latency. 
+    
+    Verder verwachten we dat het gebruik van mutual TLS tussen netwerkfuncties, gecombineerd met rolgebaseerd toegangsbeheer en tweefactorauthenticatie, de kans op ongeautoriseerde toegang tot individuele slices aanzienlijk verkleinen. De integratie van een Security Information and Event Management (SIEM)-systeem met slice\-specifieke \newline anomaliedetectie en duidelijk gedefinieerde loggingvereisten zal cruciaal zijn voor een snellere incidentrespons en betrouwbare forensische analyse.
+    
+    Het invoeren van een formeel slice-beleid, met duidelijke procedures voor incident- en changemanagement, zal volgens de verwachte resultaten bijdragen aan de continuïteit van de slice-diensten en het naleven van complianceverplichtingen. Tot slot zal het vooraf definiëren van technische vereisten, beveiligingsclassificaties en QoS-parameters per use case ervoor zorgen dat het 5Genius-netwerk op een flexibele en veilige manier kan worden opgeschaald voor toepassingen binnen onderwijs, IoT en onderzoekslaboratoria.
+    
+    Deze bevindingen zullen bijdragen aan het beantwoorden van de centrale onderzoeksvraag: op welke manier kan netwerkslicing binnen een private 5G-netwerk veilig en betrouwbaar worden geïmplementeerd in een onderwijscontext? De bevindingen zullen ook een praktisch en reproduceerbaar kader vormen waarmee HOGENT, en vergelijkbare onderwijsinstellingen, 5G netwerkslicing op hun campus veilig kunnen implementeren en continu verbeteren.
+    
+    %------------------------------------------------------------------------------
+    % Referentielijst
+    %------------------------------------------------------------------------------
+    
+    \printbibliography[heading=bibintoc]
+    
+\end{document}

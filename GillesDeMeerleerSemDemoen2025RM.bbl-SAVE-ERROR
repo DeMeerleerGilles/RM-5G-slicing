@@ -1,0 +1,1325 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{apa/apasortcite//global/global/global}
+    \entry{Alnaim2024}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=59b615a299051a4af5f2d316a8bc2ede}{%
+           family={Alnaim},
+           familyi={A\bibinitperiod},
+           given={Abdulrahman\bibnamedelima K.},
+           giveni={A\bibinitperiod\bibinitdelim K\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{2}{%
+        {Springer Science}%
+        {Business Media LLC}%
+      }
+      \strng{namehash}{59b615a299051a4af5f2d316a8bc2ede}
+      \strng{fullhash}{59b615a299051a4af5f2d316a8bc2ede}
+      \strng{fullhashraw}{59b615a299051a4af5f2d316a8bc2ede}
+      \strng{bibnamehash}{59b615a299051a4af5f2d316a8bc2ede}
+      \strng{authorbibnamehash}{59b615a299051a4af5f2d316a8bc2ede}
+      \strng{authornamehash}{59b615a299051a4af5f2d316a8bc2ede}
+      \strng{authorfullhash}{59b615a299051a4af5f2d316a8bc2ede}
+      \strng{authorfullhashraw}{59b615a299051a4af5f2d316a8bc2ede}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{1615-5270}
+      \field{journaltitle}{International Journal of Information Security}
+      \field{month}{8}
+      \field{number}{6}
+      \field{title}{Securing 5G virtual networks: a critical analysis of SDN, NFV, and network slicing security}
+      \field{volume}{23}
+      \field{year}{2024}
+      \field{dateera}{ce}
+      \field{pages}{3569\bibrangedash 3589}
+      \range{pages}{21}
+      \verb{doi}
+      \verb 10.1007/s10207-024-00900-5
+      \endverb
+      \verb{file}
+      \verb :C\:/Users/gille/OneDrive/Documents/GitHub/paper-research-methods-nl-24-25-rmdemeerleerdemoen/pdf-bronnen/s10207-024-00900-5-1.pdf:PDF
+      \endverb
+    \endentry
+    \entry{Foukas2017}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=8a5de9af58b8e7bd5c3e923f48854987}{%
+           family={Foukas},
+           familyi={F\bibinitperiod},
+           given={Xenofon},
+           giveni={X\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0217da460aa8d73a2a67a58894a84637}{%
+           family={Patounas},
+           familyi={P\bibinitperiod},
+           given={Georgios},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=81d4a8574ddca70777e7760ed5dfda99}{%
+           family={Elmokashfi},
+           familyi={E\bibinitperiod},
+           given={Ahmed},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7323f277895d8e0718fc143c87025640}{%
+           family={Marina},
+           familyi={M\bibinitperiod},
+           given={Mahesh\bibnamedelima K.},
+           giveni={M\bibinitperiod\bibinitdelim K\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{665d77518b21c1eddde8c299e2e36379}
+      \strng{fullhash}{bdc302641e62a8503e46ee5165f5156d}
+      \strng{fullhashraw}{bdc302641e62a8503e46ee5165f5156d}
+      \strng{bibnamehash}{bdc302641e62a8503e46ee5165f5156d}
+      \strng{authorbibnamehash}{bdc302641e62a8503e46ee5165f5156d}
+      \strng{authornamehash}{665d77518b21c1eddde8c299e2e36379}
+      \strng{authorfullhash}{bdc302641e62a8503e46ee5165f5156d}
+      \strng{authorfullhashraw}{bdc302641e62a8503e46ee5165f5156d}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Communications Magazine}
+      \field{number}{5}
+      \field{title}{Network Slicing in 5G: Survey and Challenges}
+      \field{volume}{55}
+      \field{year}{2017}
+      \field{dateera}{ce}
+      \field{pages}{94\bibrangedash 100}
+      \range{pages}{7}
+      \verb{doi}
+      \verb 10.1109/MCOM.2017.1600951
+      \endverb
+      \keyw{5G mobile communication;Market opportunities;Mobile computing;Cloud computing;Computer architecture}
+    \endentry
+    \entry{Citymesh2024}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=eee5af245a54b498fb77bbf841cd8373}{%
+           family={HOGENT},
+           familyi={H\bibinitperiod}}}%
+      }
+      \strng{namehash}{eee5af245a54b498fb77bbf841cd8373}
+      \strng{fullhash}{eee5af245a54b498fb77bbf841cd8373}
+      \strng{fullhashraw}{eee5af245a54b498fb77bbf841cd8373}
+      \strng{bibnamehash}{eee5af245a54b498fb77bbf841cd8373}
+      \strng{authorbibnamehash}{eee5af245a54b498fb77bbf841cd8373}
+      \strng{authornamehash}{eee5af245a54b498fb77bbf841cd8373}
+      \strng{authorfullhash}{eee5af245a54b498fb77bbf841cd8373}
+      \strng{authorfullhashraw}{eee5af245a54b498fb77bbf841cd8373}
+      \field{extraname}{1}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{5Genius}
+      \field{urlday}{16}
+      \field{urlmonth}{5}
+      \field{urlyear}{2025}
+      \field{year}{2024}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.5genius.be/
+      \endverb
+      \verb{url}
+      \verb https://www.5genius.be/
+      \endverb
+    \endentry
+    \entry{HOGENT2025}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=eee5af245a54b498fb77bbf841cd8373}{%
+           family={HOGENT},
+           familyi={H\bibinitperiod}}}%
+      }
+      \strng{namehash}{eee5af245a54b498fb77bbf841cd8373}
+      \strng{fullhash}{eee5af245a54b498fb77bbf841cd8373}
+      \strng{fullhashraw}{eee5af245a54b498fb77bbf841cd8373}
+      \strng{bibnamehash}{eee5af245a54b498fb77bbf841cd8373}
+      \strng{authorbibnamehash}{eee5af245a54b498fb77bbf841cd8373}
+      \strng{authornamehash}{eee5af245a54b498fb77bbf841cd8373}
+      \strng{authorfullhash}{eee5af245a54b498fb77bbf841cd8373}
+      \strng{authorfullhashraw}{eee5af245a54b498fb77bbf841cd8373}
+      \field{extraname}{2}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{MOVE-IT LAB}
+      \field{urlday}{17}
+      \field{urlmonth}{5}
+      \field{urlyear}{2025}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.hogent.be/onderzoekscentra/health-and-water-technology/move-it-lab/
+      \endverb
+      \verb{url}
+      \verb https://www.hogent.be/onderzoekscentra/health-and-water-technology/move-it-lab/
+      \endverb
+    \endentry
+    \entry{Mahdi2023}{inbook}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=2386075d42fd787eb17216743ac9b62c}{%
+           family={Mahdi},
+           familyi={M\bibinitperiod},
+           given={Suadad\bibnamedelima S.},
+           giveni={S\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a2b60529aaedeb984e49debfb35a54ce}{%
+           family={Abdullah},
+           familyi={A\bibinitperiod},
+           given={Alharith\bibnamedelima A.},
+           giveni={A\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{3}{}{%
+        {{hash=c3d65c296a7c81566c0cdfdf715901cf}{%
+           family={Al-Emran},
+           familyi={A\bibinithyphendelim E\bibinitperiod},
+           given={Mostafa},
+           giveni={M\bibinitperiod}}}%
+        {{hash=bb04b430428a959281822d51ff7cfb3c}{%
+           family={Al-Sharafi},
+           familyi={A\bibinithyphendelim S\bibinitperiod},
+           given={Mohammed\bibnamedelima A.},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=f1f56d75a6774e20d0300c9dc245d9a6}{%
+           family={Shaalan},
+           familyi={S\bibinitperiod},
+           given={Khaled},
+           giveni={K\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Cham}%
+      }
+      \list{publisher}{1}{%
+        {Springer International Publishing}%
+      }
+      \strng{namehash}{1b73f15784729852c7c3f1ec12d81223}
+      \strng{fullhash}{1b73f15784729852c7c3f1ec12d81223}
+      \strng{fullhashraw}{1b73f15784729852c7c3f1ec12d81223}
+      \strng{bibnamehash}{1b73f15784729852c7c3f1ec12d81223}
+      \strng{authorbibnamehash}{1b73f15784729852c7c3f1ec12d81223}
+      \strng{authornamehash}{1b73f15784729852c7c3f1ec12d81223}
+      \strng{authorfullhash}{1b73f15784729852c7c3f1ec12d81223}
+      \strng{authorfullhashraw}{1b73f15784729852c7c3f1ec12d81223}
+      \strng{editorbibnamehash}{44c59d7ba1da54c2c9f25702dd121060}
+      \strng{editornamehash}{9af5b99816eeb52b23bdac4949e0e1d6}
+      \strng{editorfullhash}{44c59d7ba1da54c2c9f25702dd121060}
+      \strng{editorfullhashraw}{44c59d7ba1da54c2c9f25702dd121060}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Network slicing has surfaced as one of the most promising technologies for enabling a variety of services in order to satisfy the demands of fifth-generation networks in new-generation networks. Although there are many surveys on network slicing, there is no comprehensive study of all aspects including slicing implementation scenarios and network slicing security. In this paper, we give an overview of network slicing based on software-defined networks and network function virtualization, and also a comprehensive analysis of the fundamental concepts of slicing architecture. On the other hand, we highlight the different scenarios for implementing the network slicing concept, after which we discuss the security concept of network slicing, threats and weaknesses in the network slice architecture, and possible solutions for this. Finally, we review the latest research findings in the field of achieving basic security objectives for network slicing. This paper paves the way for academics to work on attaining network slicing security in a variety of slicing scenarios.}
+      \field{booktitle}{International Conference on Information Systems and Intelligent Applications}
+      \field{isbn}{978-3-031-16865-9}
+      \field{title}{Survey on Enabling Network Slicing Based on SDN/NFV}
+      \field{year}{2023}
+      \field{dateera}{ce}
+      \field{pages}{733\bibrangedash 758}
+      \range{pages}{26}
+    \endentry
+    \entry{Mohan2022}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=fc37e3b38ef2536fac67ec4524fd008a}{%
+           family={Mohan},
+           familyi={M\bibinitperiod},
+           given={Jaya},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=16bace7a51f28b36c728e0af877c3855}{%
+           family={Sugunaraj},
+           familyi={S\bibinitperiod},
+           given={Niroop},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=354508f17f699f130a5ea32508ebd38e}{%
+           family={Prakash},
+           familyi={P\bibinitperiod},
+           given={Ranganathan},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{87fe2ec5b861824624aace82b55bdf65}
+      \strng{fullhash}{6bd1820aa69964bd873d634c4ac6ed64}
+      \strng{fullhashraw}{6bd1820aa69964bd873d634c4ac6ed64}
+      \strng{bibnamehash}{6bd1820aa69964bd873d634c4ac6ed64}
+      \strng{authorbibnamehash}{6bd1820aa69964bd873d634c4ac6ed64}
+      \strng{authornamehash}{87fe2ec5b861824624aace82b55bdf65}
+      \strng{authorfullhash}{6bd1820aa69964bd873d634c4ac6ed64}
+      \strng{authorfullhashraw}{6bd1820aa69964bd873d634c4ac6ed64}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{5}
+      \field{title}{Cyber Security Threats for 5G Networks}
+      \field{year}{2022}
+      \field{dateera}{ce}
+      \field{pages}{446\bibrangedash 454}
+      \range{pages}{9}
+      \verb{doi}
+      \verb 10.1109/eIT53891.2022.9813965
+      \endverb
+      \verb{file}
+      \verb :C\:/Users/gille/OneDrive/Documents/GitHub/paper-research-methods-nl-24-25-rmdemeerleerdemoen/pdf-bronnen/Cyber_Security_Threats_for_5G_Networks-1.pdf:PDF
+      \endverb
+    \endentry
+    \entry{Olimid2020}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=773c2cb58b39d591e9d5dc72d4dce949}{%
+           family={Olimid},
+           familyi={O\bibinitperiod},
+           given={Ruxandra\bibnamedelima F.},
+           giveni={R\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=347334ee3638f476c17b4249fd53781f}{%
+           family={Nencioni},
+           familyi={N\bibinitperiod},
+           given={Gianfranco},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e590351318b5ec9f9bfb2aaadfe1ba37}
+      \strng{fullhash}{e590351318b5ec9f9bfb2aaadfe1ba37}
+      \strng{fullhashraw}{e590351318b5ec9f9bfb2aaadfe1ba37}
+      \strng{bibnamehash}{e590351318b5ec9f9bfb2aaadfe1ba37}
+      \strng{authorbibnamehash}{e590351318b5ec9f9bfb2aaadfe1ba37}
+      \strng{authornamehash}{e590351318b5ec9f9bfb2aaadfe1ba37}
+      \strng{authorfullhash}{e590351318b5ec9f9bfb2aaadfe1ba37}
+      \strng{authorfullhashraw}{e590351318b5ec9f9bfb2aaadfe1ba37}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Access}
+      \field{title}{5G Network Slicing: A Security Overview}
+      \field{volume}{8}
+      \field{year}{2020}
+      \field{pages}{99999\bibrangedash 100009}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.1109/ACCESS.2020.2997702
+      \endverb
+      \verb{file}
+      \verb :C\:/Users/gille/OneDrive/Documents/GitHub/paper-research-methods-nl-24-25-rmdemeerleerdemoen/pdf-bronnen/5g-network-slicing-a-security-overview-rx280tzris.pdf:PDF
+      \endverb
+      \keyw{Security;Network slicing;5G mobile communication;3GPP;Industries;Computer architecture;Streaming media;5G;network slicing;security}
+    \endentry
+    \entry{Wang2023}{inbook}{}{}
+      \name{author}{9}{}{%
+        {{un=0,uniquepart=base,hash=97ea4addef0a6948a5af2dcd3a97e675}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Yong},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9a8e37c2db183faff113a94a5dbc4914}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Rui},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4f1e33032cdd17c1c4c17fe05bd0772d}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Xin},
+           giveni={X\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=88ffb03470d01bead6b6ad92a23ace17}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Donglan},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8c6d18e2d167e1a3dc88c0166bbc3471}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Hao},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=631bdce5289be54717cd74a75f516b25}{%
+           family={Ma},
+           familyi={M\bibinitperiod},
+           given={Lei},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0c82df3ee36c0c0423cf3f82ecba127a}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Fangzhe},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=333cfce142db1de085c1dd66c1da5373}{%
+           family={Sun},
+           familyi={S\bibinitperiod},
+           given={Lili},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=96e00c517187dc06e7bde536c545d81a}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Zhenghao},
+           giveni={Z\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{19}{}{%
+        {{hash=269ca2371293161be4bc944482b509d7}{%
+           family={Zhou},
+           familyi={Z\bibinitperiod},
+           given={Jianying},
+           giveni={J\bibinitperiod}}}%
+        {{hash=4819c7435b5fdc12cb7e9972b8f7400e}{%
+           family={Batina},
+           familyi={B\bibinitperiod},
+           given={Lejla},
+           giveni={L\bibinitperiod}}}%
+        {{hash=831f905e5e5d1a012556a6609cc396b0}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Zengpeng},
+           giveni={Z\bibinitperiod}}}%
+        {{hash=4896cf5332bbb298a8910059d0e1082b}{%
+           family={Lin},
+           familyi={L\bibinitperiod},
+           given={Jingqiang},
+           giveni={J\bibinitperiod}}}%
+        {{hash=87a73595e1f677696a7e564fc36a7b0e}{%
+           family={Losiouk},
+           familyi={L\bibinitperiod},
+           given={Eleonora},
+           giveni={E\bibinitperiod}}}%
+        {{hash=81113759d9a805d2d4b7e45adfde9c8e}{%
+           family={Majumdar},
+           familyi={M\bibinitperiod},
+           given={Suryadipta},
+           giveni={S\bibinitperiod}}}%
+        {{hash=83b2bb78d9ca2a476c685e328c126ba4}{%
+           family={Mashima},
+           familyi={M\bibinitperiod},
+           given={Daisuke},
+           giveni={D\bibinitperiod}}}%
+        {{hash=447d0faa9b0633e00ba97021b6ef4af6}{%
+           family={Meng},
+           familyi={M\bibinitperiod},
+           given={Weizhi},
+           giveni={W\bibinitperiod}}}%
+        {{hash=58e6ea92f9ba580e67a4d734cf994649}{%
+           family={Picek},
+           familyi={P\bibinitperiod},
+           given={Stjepan},
+           giveni={S\bibinitperiod}}}%
+        {{hash=83d0b1b7600916a191f69a9215e83244}{%
+           family={Rahman},
+           familyi={R\bibinitperiod},
+           given={Mohammad\bibnamedelima Ashiqur},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=9b3c8db2eb9b11fa084b64ac9f4e4e42}{%
+           family={Shao},
+           familyi={S\bibinitperiod},
+           given={Jun},
+           giveni={J\bibinitperiod}}}%
+        {{hash=229b621768c354b3e647500ab0d393d9}{%
+           family={Shimaoka},
+           familyi={S\bibinitperiod},
+           given={Masaki},
+           giveni={M\bibinitperiod}}}%
+        {{hash=b9dd9a7d57743d48f68452be7aabb90f}{%
+           family={Soremekun},
+           familyi={S\bibinitperiod},
+           given={Ezekiel},
+           giveni={E\bibinitperiod}}}%
+        {{hash=0c9c584fa76f397b780750f0deefdadb}{%
+           family={Su},
+           familyi={S\bibinitperiod},
+           given={Chunhua},
+           giveni={C\bibinitperiod}}}%
+        {{hash=fa21302a7fabe1d222ad5ddaaa524ae6}{%
+           family={Teh},
+           familyi={T\bibinitperiod},
+           given={Je\bibnamedelima Sen},
+           giveni={J\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+        {{hash=bb2fcb99ddba660001305cc3ad020679}{%
+           family={Udovenko},
+           familyi={U\bibinitperiod},
+           given={Aleksei},
+           giveni={A\bibinitperiod}}}%
+        {{hash=03ebb954658194d4f7fe4cd6f9a1c295}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Cong},
+           giveni={C\bibinitperiod}}}%
+        {{hash=aa80130ebe9a6baa1e8939701b6ff1ac}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Leo},
+           giveni={L\bibinitperiod}}}%
+        {{hash=919b250a05c8b274c70b724ddcef345a}{%
+           family={Zhauniarovich},
+           familyi={Z\bibinitperiod},
+           given={Yury},
+           giveni={Y\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Cham}%
+      }
+      \list{publisher}{1}{%
+        {Springer Nature Switzerland}%
+      }
+      \strng{namehash}{78da58c085b7e56d197d94ceb741e3b0}
+      \strng{fullhash}{dce84a4379a5498d9b1188770e4b6d57}
+      \strng{fullhashraw}{dce84a4379a5498d9b1188770e4b6d57}
+      \strng{bibnamehash}{dce84a4379a5498d9b1188770e4b6d57}
+      \strng{authorbibnamehash}{dce84a4379a5498d9b1188770e4b6d57}
+      \strng{authornamehash}{78da58c085b7e56d197d94ceb741e3b0}
+      \strng{authorfullhash}{dce84a4379a5498d9b1188770e4b6d57}
+      \strng{authorfullhashraw}{dce84a4379a5498d9b1188770e4b6d57}
+      \strng{editorbibnamehash}{07eff4ca1fe58c54cbaa081bb99710b5}
+      \strng{editornamehash}{f00a6adf00128e264a87550ed104e5b3}
+      \strng{editorfullhash}{07eff4ca1fe58c54cbaa081bb99710b5}
+      \strng{editorfullhashraw}{07eff4ca1fe58c54cbaa081bb99710b5}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{A 5G TLS implementation vulnerability testing framework is proposed. By constructing a TLS vulnerability database using the public TLS security vulnerabilities, the framework can estimate vulnerabilities for the TLS implementation deployed in 5G core network and entity devices, based on the TLS version and TLS implementation library information obtained during the scanning. Multi-dimensional features of the interactive information of the TLS implementation and online machine-learning methods are used to build a model, thus being used to obtain the TLS implementation library information. The vulnerabilities are also tested by simulating the handshake process and sending customized interactive information.}
+      \field{booktitle}{Applied Cryptography and Network Security Workshops}
+      \field{isbn}{978-3-031-41181-6}
+      \field{title}{A Framework for TLS Implementation Vulnerability Testing in 5G}
+      \field{year}{2023}
+      \field{dateera}{ce}
+      \field{pages}{284\bibrangedash 298}
+      \range{pages}{15}
+    \endentry
+    \entry{Wu2022}{inbook}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=cf5ec2709a9969e9fc7c08d1ac2b8da2}{%
+           family={Wu},
+           familyi={W\bibinitperiod},
+           given={Tin-Yu},
+           giveni={T\bibinithyphendelim Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=13e1ff50941a9baee5b7bc6c5e4cd210}{%
+           family={Jie},
+           familyi={J\bibinitperiod},
+           given={Tey\bibnamedelima Fu},
+           giveni={T\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{5}{}{%
+        {{hash=efda5891fc3dc8392457a47bed5a6571}{%
+           family={Nicopolitidis},
+           familyi={N\bibinitperiod},
+           given={Petros},
+           giveni={P\bibinitperiod}}}%
+        {{hash=ab6faa07559cafc6ced64d3e023e1d64}{%
+           family={Misra},
+           familyi={M\bibinitperiod},
+           given={Sudip},
+           giveni={S\bibinitperiod}}}%
+        {{hash=1a1b5227d74de493790a3b6c9b393fb9}{%
+           family={Yang},
+           familyi={Y\bibinitperiod},
+           given={Laurence\bibnamedelima T.},
+           giveni={L\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+        {{hash=e81f9a095c75c7befa84cc4a25b3195d}{%
+           family={Zeigler},
+           familyi={Z\bibinitperiod},
+           given={Bernard},
+           giveni={B\bibinitperiod}}}%
+        {{hash=407a15b78f23597806a8ea1fea958670}{%
+           family={Ning},
+           familyi={N\bibinitperiod},
+           given={Zhaolng},
+           giveni={Z\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Cham}%
+      }
+      \list{publisher}{1}{%
+        {Springer International Publishing}%
+      }
+      \strng{namehash}{244c22093861674920393bf6ffbdd7dd}
+      \strng{fullhash}{244c22093861674920393bf6ffbdd7dd}
+      \strng{fullhashraw}{244c22093861674920393bf6ffbdd7dd}
+      \strng{bibnamehash}{244c22093861674920393bf6ffbdd7dd}
+      \strng{authorbibnamehash}{244c22093861674920393bf6ffbdd7dd}
+      \strng{authornamehash}{244c22093861674920393bf6ffbdd7dd}
+      \strng{authorfullhash}{244c22093861674920393bf6ffbdd7dd}
+      \strng{authorfullhashraw}{244c22093861674920393bf6ffbdd7dd}
+      \strng{editorbibnamehash}{aaf2e9149449a8b527018b7c3146457b}
+      \strng{editornamehash}{ea4b704a9127d55610935adfb3d409dc}
+      \strng{editorfullhash}{aaf2e9149449a8b527018b7c3146457b}
+      \strng{editorfullhashraw}{aaf2e9149449a8b527018b7c3146457b}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{5G technologies are envisaged supporting novel use-cases for vertical industries. All the verticals, however, originate numerous use scenarios with different needs that 5G networks have to sustain effectively in the future. At present, ``network slicing'' is the key research direction that has attracted a lot of attention and we therefore focus on the 5G network slicing security in the following. First, we introduce the technical background and architecture of 5G, explain the architecture of SDN/NFV and the threats to information security, and discuss the privacy of 5G. Besides spotlighting ``Network Slicing Security,'' including inter-slice and intra-slice security threats and harmonized resource between inter-domain slice segments, the final part also mentions security risks related to 5G network slicing and corresponding solutions identified by 3GPP.}
+      \field{booktitle}{Advances in Computing, Informatics, Networking and Cybersecurity: A Book Honoring Professor Mohammad S. Obaidat's Significant Scientific Contributions}
+      \field{isbn}{978-3-030-87049-2}
+      \field{title}{5G Network Slicing Security}
+      \field{year}{2022}
+      \field{dateera}{ce}
+      \field{pages}{755\bibrangedash 780}
+      \range{pages}{26}
+      \verb{doi}
+      \verb 10.1007/978-3-030-87049-2_28
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1007/978-3-030-87049-2_28
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1007/978-3-030-87049-2_28
+      \endverb
+    \endentry
+    \entry{Xiang2016}{book}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=3844102187eee3c3c63e59356b0117b7}{%
+           family={Xiang},
+           familyi={X\bibinitperiod},
+           given={Wei},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4ac471b84e6b8c3d15eb682cc39ccdd0}{%
+           family={Zheng},
+           familyi={Z\bibinitperiod},
+           given={Kan},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cada02a68f59df42ef9678d5d73027f9}{%
+           family={Shen},
+           familyi={S\bibinitperiod},
+           given={Xuemin},
+           giveni={X\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{e468424bdb80f180c078852114ee3316}
+      \strng{fullhash}{46f7ec01750e34504e451cb351844436}
+      \strng{fullhashraw}{46f7ec01750e34504e451cb351844436}
+      \strng{bibnamehash}{46f7ec01750e34504e451cb351844436}
+      \strng{authorbibnamehash}{46f7ec01750e34504e451cb351844436}
+      \strng{authornamehash}{e468424bdb80f180c078852114ee3316}
+      \strng{authorfullhash}{46f7ec01750e34504e451cb351844436}
+      \strng{authorfullhashraw}{46f7ec01750e34504e451cb351844436}
+      \field{sortinit}{X}
+      \field{sortinithash}{1965c258adceecf23ce3d67b05113442}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{5G mobile communications}
+      \field{year}{2016}
+      \verb{file}
+      \verb :C\:/Users/gille/OneDrive/Documents/GitHub/paper-research-methods-nl-24-25-rmdemeerleerdemoen/pdf-bronnen/978-3-319-34208-5.pdf:PDF
+      \endverb
+    \endentry
+  \enddatalist
+  \datalist[entry]{apa/global//global/global/global}
+    \entry{Alnaim2024}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=59b615a299051a4af5f2d316a8bc2ede}{%
+           family={Alnaim},
+           familyi={A\bibinitperiod},
+           given={Abdulrahman\bibnamedelima K.},
+           giveni={A\bibinitperiod\bibinitdelim K\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{2}{%
+        {Springer Science}%
+        {Business Media LLC}%
+      }
+      \strng{namehash}{59b615a299051a4af5f2d316a8bc2ede}
+      \strng{fullhash}{59b615a299051a4af5f2d316a8bc2ede}
+      \strng{fullhashraw}{59b615a299051a4af5f2d316a8bc2ede}
+      \strng{bibnamehash}{59b615a299051a4af5f2d316a8bc2ede}
+      \strng{authorbibnamehash}{59b615a299051a4af5f2d316a8bc2ede}
+      \strng{authornamehash}{59b615a299051a4af5f2d316a8bc2ede}
+      \strng{authorfullhash}{59b615a299051a4af5f2d316a8bc2ede}
+      \strng{authorfullhashraw}{59b615a299051a4af5f2d316a8bc2ede}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{1615-5270}
+      \field{journaltitle}{International Journal of Information Security}
+      \field{month}{8}
+      \field{number}{6}
+      \field{title}{Securing 5G virtual networks: a critical analysis of SDN, NFV, and network slicing security}
+      \field{volume}{23}
+      \field{year}{2024}
+      \field{dateera}{ce}
+      \field{pages}{3569\bibrangedash 3589}
+      \range{pages}{21}
+      \verb{doi}
+      \verb 10.1007/s10207-024-00900-5
+      \endverb
+      \verb{file}
+      \verb :C\:/Users/gille/OneDrive/Documents/GitHub/paper-research-methods-nl-24-25-rmdemeerleerdemoen/pdf-bronnen/s10207-024-00900-5-1.pdf:PDF
+      \endverb
+    \endentry
+    \entry{Foukas2017}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=8a5de9af58b8e7bd5c3e923f48854987}{%
+           family={Foukas},
+           familyi={F\bibinitperiod},
+           given={Xenofon},
+           giveni={X\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0217da460aa8d73a2a67a58894a84637}{%
+           family={Patounas},
+           familyi={P\bibinitperiod},
+           given={Georgios},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=81d4a8574ddca70777e7760ed5dfda99}{%
+           family={Elmokashfi},
+           familyi={E\bibinitperiod},
+           given={Ahmed},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7323f277895d8e0718fc143c87025640}{%
+           family={Marina},
+           familyi={M\bibinitperiod},
+           given={Mahesh\bibnamedelima K.},
+           giveni={M\bibinitperiod\bibinitdelim K\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{665d77518b21c1eddde8c299e2e36379}
+      \strng{fullhash}{bdc302641e62a8503e46ee5165f5156d}
+      \strng{fullhashraw}{bdc302641e62a8503e46ee5165f5156d}
+      \strng{bibnamehash}{bdc302641e62a8503e46ee5165f5156d}
+      \strng{authorbibnamehash}{bdc302641e62a8503e46ee5165f5156d}
+      \strng{authornamehash}{665d77518b21c1eddde8c299e2e36379}
+      \strng{authorfullhash}{bdc302641e62a8503e46ee5165f5156d}
+      \strng{authorfullhashraw}{bdc302641e62a8503e46ee5165f5156d}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Communications Magazine}
+      \field{number}{5}
+      \field{title}{Network Slicing in 5G: Survey and Challenges}
+      \field{volume}{55}
+      \field{year}{2017}
+      \field{dateera}{ce}
+      \field{pages}{94\bibrangedash 100}
+      \range{pages}{7}
+      \verb{doi}
+      \verb 10.1109/MCOM.2017.1600951
+      \endverb
+      \keyw{5G mobile communication;Market opportunities;Mobile computing;Cloud computing;Computer architecture}
+    \endentry
+    \entry{Citymesh2024}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=eee5af245a54b498fb77bbf841cd8373}{%
+           family={HOGENT},
+           familyi={H\bibinitperiod}}}%
+      }
+      \strng{namehash}{eee5af245a54b498fb77bbf841cd8373}
+      \strng{fullhash}{eee5af245a54b498fb77bbf841cd8373}
+      \strng{fullhashraw}{eee5af245a54b498fb77bbf841cd8373}
+      \strng{bibnamehash}{eee5af245a54b498fb77bbf841cd8373}
+      \strng{authorbibnamehash}{eee5af245a54b498fb77bbf841cd8373}
+      \strng{authornamehash}{eee5af245a54b498fb77bbf841cd8373}
+      \strng{authorfullhash}{eee5af245a54b498fb77bbf841cd8373}
+      \strng{authorfullhashraw}{eee5af245a54b498fb77bbf841cd8373}
+      \field{extraname}{1}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{5Genius}
+      \field{urlday}{16}
+      \field{urlmonth}{5}
+      \field{urlyear}{2025}
+      \field{year}{2024}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.5genius.be/
+      \endverb
+      \verb{url}
+      \verb https://www.5genius.be/
+      \endverb
+    \endentry
+    \entry{HOGENT2025}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=eee5af245a54b498fb77bbf841cd8373}{%
+           family={HOGENT},
+           familyi={H\bibinitperiod}}}%
+      }
+      \strng{namehash}{eee5af245a54b498fb77bbf841cd8373}
+      \strng{fullhash}{eee5af245a54b498fb77bbf841cd8373}
+      \strng{fullhashraw}{eee5af245a54b498fb77bbf841cd8373}
+      \strng{bibnamehash}{eee5af245a54b498fb77bbf841cd8373}
+      \strng{authorbibnamehash}{eee5af245a54b498fb77bbf841cd8373}
+      \strng{authornamehash}{eee5af245a54b498fb77bbf841cd8373}
+      \strng{authorfullhash}{eee5af245a54b498fb77bbf841cd8373}
+      \strng{authorfullhashraw}{eee5af245a54b498fb77bbf841cd8373}
+      \field{extraname}{2}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{MOVE-IT LAB}
+      \field{urlday}{17}
+      \field{urlmonth}{5}
+      \field{urlyear}{2025}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.hogent.be/onderzoekscentra/health-and-water-technology/move-it-lab/
+      \endverb
+      \verb{url}
+      \verb https://www.hogent.be/onderzoekscentra/health-and-water-technology/move-it-lab/
+      \endverb
+    \endentry
+    \entry{Mahdi2023}{inbook}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=2386075d42fd787eb17216743ac9b62c}{%
+           family={Mahdi},
+           familyi={M\bibinitperiod},
+           given={Suadad\bibnamedelima S.},
+           giveni={S\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a2b60529aaedeb984e49debfb35a54ce}{%
+           family={Abdullah},
+           familyi={A\bibinitperiod},
+           given={Alharith\bibnamedelima A.},
+           giveni={A\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{3}{}{%
+        {{hash=c3d65c296a7c81566c0cdfdf715901cf}{%
+           family={Al-Emran},
+           familyi={A\bibinithyphendelim E\bibinitperiod},
+           given={Mostafa},
+           giveni={M\bibinitperiod}}}%
+        {{hash=bb04b430428a959281822d51ff7cfb3c}{%
+           family={Al-Sharafi},
+           familyi={A\bibinithyphendelim S\bibinitperiod},
+           given={Mohammed\bibnamedelima A.},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=f1f56d75a6774e20d0300c9dc245d9a6}{%
+           family={Shaalan},
+           familyi={S\bibinitperiod},
+           given={Khaled},
+           giveni={K\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Cham}%
+      }
+      \list{publisher}{1}{%
+        {Springer International Publishing}%
+      }
+      \strng{namehash}{1b73f15784729852c7c3f1ec12d81223}
+      \strng{fullhash}{1b73f15784729852c7c3f1ec12d81223}
+      \strng{fullhashraw}{1b73f15784729852c7c3f1ec12d81223}
+      \strng{bibnamehash}{1b73f15784729852c7c3f1ec12d81223}
+      \strng{authorbibnamehash}{1b73f15784729852c7c3f1ec12d81223}
+      \strng{authornamehash}{1b73f15784729852c7c3f1ec12d81223}
+      \strng{authorfullhash}{1b73f15784729852c7c3f1ec12d81223}
+      \strng{authorfullhashraw}{1b73f15784729852c7c3f1ec12d81223}
+      \strng{editorbibnamehash}{44c59d7ba1da54c2c9f25702dd121060}
+      \strng{editornamehash}{9af5b99816eeb52b23bdac4949e0e1d6}
+      \strng{editorfullhash}{44c59d7ba1da54c2c9f25702dd121060}
+      \strng{editorfullhashraw}{44c59d7ba1da54c2c9f25702dd121060}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Network slicing has surfaced as one of the most promising technologies for enabling a variety of services in order to satisfy the demands of fifth-generation networks in new-generation networks. Although there are many surveys on network slicing, there is no comprehensive study of all aspects including slicing implementation scenarios and network slicing security. In this paper, we give an overview of network slicing based on software-defined networks and network function virtualization, and also a comprehensive analysis of the fundamental concepts of slicing architecture. On the other hand, we highlight the different scenarios for implementing the network slicing concept, after which we discuss the security concept of network slicing, threats and weaknesses in the network slice architecture, and possible solutions for this. Finally, we review the latest research findings in the field of achieving basic security objectives for network slicing. This paper paves the way for academics to work on attaining network slicing security in a variety of slicing scenarios.}
+      \field{booktitle}{International Conference on Information Systems and Intelligent Applications}
+      \field{isbn}{978-3-031-16865-9}
+      \field{title}{Survey on Enabling Network Slicing Based on SDN/NFV}
+      \field{year}{2023}
+      \field{dateera}{ce}
+      \field{pages}{733\bibrangedash 758}
+      \range{pages}{26}
+    \endentry
+    \entry{Mohan2022}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=fc37e3b38ef2536fac67ec4524fd008a}{%
+           family={Mohan},
+           familyi={M\bibinitperiod},
+           given={Jaya},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=16bace7a51f28b36c728e0af877c3855}{%
+           family={Sugunaraj},
+           familyi={S\bibinitperiod},
+           given={Niroop},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=354508f17f699f130a5ea32508ebd38e}{%
+           family={Prakash},
+           familyi={P\bibinitperiod},
+           given={Ranganathan},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{87fe2ec5b861824624aace82b55bdf65}
+      \strng{fullhash}{6bd1820aa69964bd873d634c4ac6ed64}
+      \strng{fullhashraw}{6bd1820aa69964bd873d634c4ac6ed64}
+      \strng{bibnamehash}{6bd1820aa69964bd873d634c4ac6ed64}
+      \strng{authorbibnamehash}{6bd1820aa69964bd873d634c4ac6ed64}
+      \strng{authornamehash}{87fe2ec5b861824624aace82b55bdf65}
+      \strng{authorfullhash}{6bd1820aa69964bd873d634c4ac6ed64}
+      \strng{authorfullhashraw}{6bd1820aa69964bd873d634c4ac6ed64}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{5}
+      \field{title}{Cyber Security Threats for 5G Networks}
+      \field{year}{2022}
+      \field{dateera}{ce}
+      \field{pages}{446\bibrangedash 454}
+      \range{pages}{9}
+      \verb{doi}
+      \verb 10.1109/eIT53891.2022.9813965
+      \endverb
+      \verb{file}
+      \verb :C\:/Users/gille/OneDrive/Documents/GitHub/paper-research-methods-nl-24-25-rmdemeerleerdemoen/pdf-bronnen/Cyber_Security_Threats_for_5G_Networks-1.pdf:PDF
+      \endverb
+    \endentry
+    \entry{Olimid2020}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=773c2cb58b39d591e9d5dc72d4dce949}{%
+           family={Olimid},
+           familyi={O\bibinitperiod},
+           given={Ruxandra\bibnamedelima F.},
+           giveni={R\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=347334ee3638f476c17b4249fd53781f}{%
+           family={Nencioni},
+           familyi={N\bibinitperiod},
+           given={Gianfranco},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e590351318b5ec9f9bfb2aaadfe1ba37}
+      \strng{fullhash}{e590351318b5ec9f9bfb2aaadfe1ba37}
+      \strng{fullhashraw}{e590351318b5ec9f9bfb2aaadfe1ba37}
+      \strng{bibnamehash}{e590351318b5ec9f9bfb2aaadfe1ba37}
+      \strng{authorbibnamehash}{e590351318b5ec9f9bfb2aaadfe1ba37}
+      \strng{authornamehash}{e590351318b5ec9f9bfb2aaadfe1ba37}
+      \strng{authorfullhash}{e590351318b5ec9f9bfb2aaadfe1ba37}
+      \strng{authorfullhashraw}{e590351318b5ec9f9bfb2aaadfe1ba37}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Access}
+      \field{title}{5G Network Slicing: A Security Overview}
+      \field{volume}{8}
+      \field{year}{2020}
+      \field{pages}{99999\bibrangedash 100009}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.1109/ACCESS.2020.2997702
+      \endverb
+      \verb{file}
+      \verb :C\:/Users/gille/OneDrive/Documents/GitHub/paper-research-methods-nl-24-25-rmdemeerleerdemoen/pdf-bronnen/5g-network-slicing-a-security-overview-rx280tzris.pdf:PDF
+      \endverb
+      \keyw{Security;Network slicing;5G mobile communication;3GPP;Industries;Computer architecture;Streaming media;5G;network slicing;security}
+    \endentry
+    \entry{Wang2023}{inbook}{}{}
+      \name{author}{9}{}{%
+        {{un=0,uniquepart=base,hash=97ea4addef0a6948a5af2dcd3a97e675}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Yong},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9a8e37c2db183faff113a94a5dbc4914}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Rui},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4f1e33032cdd17c1c4c17fe05bd0772d}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Xin},
+           giveni={X\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=88ffb03470d01bead6b6ad92a23ace17}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Donglan},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8c6d18e2d167e1a3dc88c0166bbc3471}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Hao},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=631bdce5289be54717cd74a75f516b25}{%
+           family={Ma},
+           familyi={M\bibinitperiod},
+           given={Lei},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0c82df3ee36c0c0423cf3f82ecba127a}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Fangzhe},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=333cfce142db1de085c1dd66c1da5373}{%
+           family={Sun},
+           familyi={S\bibinitperiod},
+           given={Lili},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=96e00c517187dc06e7bde536c545d81a}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Zhenghao},
+           giveni={Z\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{19}{}{%
+        {{hash=269ca2371293161be4bc944482b509d7}{%
+           family={Zhou},
+           familyi={Z\bibinitperiod},
+           given={Jianying},
+           giveni={J\bibinitperiod}}}%
+        {{hash=4819c7435b5fdc12cb7e9972b8f7400e}{%
+           family={Batina},
+           familyi={B\bibinitperiod},
+           given={Lejla},
+           giveni={L\bibinitperiod}}}%
+        {{hash=831f905e5e5d1a012556a6609cc396b0}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Zengpeng},
+           giveni={Z\bibinitperiod}}}%
+        {{hash=4896cf5332bbb298a8910059d0e1082b}{%
+           family={Lin},
+           familyi={L\bibinitperiod},
+           given={Jingqiang},
+           giveni={J\bibinitperiod}}}%
+        {{hash=87a73595e1f677696a7e564fc36a7b0e}{%
+           family={Losiouk},
+           familyi={L\bibinitperiod},
+           given={Eleonora},
+           giveni={E\bibinitperiod}}}%
+        {{hash=81113759d9a805d2d4b7e45adfde9c8e}{%
+           family={Majumdar},
+           familyi={M\bibinitperiod},
+           given={Suryadipta},
+           giveni={S\bibinitperiod}}}%
+        {{hash=83b2bb78d9ca2a476c685e328c126ba4}{%
+           family={Mashima},
+           familyi={M\bibinitperiod},
+           given={Daisuke},
+           giveni={D\bibinitperiod}}}%
+        {{hash=447d0faa9b0633e00ba97021b6ef4af6}{%
+           family={Meng},
+           familyi={M\bibinitperiod},
+           given={Weizhi},
+           giveni={W\bibinitperiod}}}%
+        {{hash=58e6ea92f9ba580e67a4d734cf994649}{%
+           family={Picek},
+           familyi={P\bibinitperiod},
+           given={Stjepan},
+           giveni={S\bibinitperiod}}}%
+        {{hash=83d0b1b7600916a191f69a9215e83244}{%
+           family={Rahman},
+           familyi={R\bibinitperiod},
+           given={Mohammad\bibnamedelima Ashiqur},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=9b3c8db2eb9b11fa084b64ac9f4e4e42}{%
+           family={Shao},
+           familyi={S\bibinitperiod},
+           given={Jun},
+           giveni={J\bibinitperiod}}}%
+        {{hash=229b621768c354b3e647500ab0d393d9}{%
+           family={Shimaoka},
+           familyi={S\bibinitperiod},
+           given={Masaki},
+           giveni={M\bibinitperiod}}}%
+        {{hash=b9dd9a7d57743d48f68452be7aabb90f}{%
+           family={Soremekun},
+           familyi={S\bibinitperiod},
+           given={Ezekiel},
+           giveni={E\bibinitperiod}}}%
+        {{hash=0c9c584fa76f397b780750f0deefdadb}{%
+           family={Su},
+           familyi={S\bibinitperiod},
+           given={Chunhua},
+           giveni={C\bibinitperiod}}}%
+        {{hash=fa21302a7fabe1d222ad5ddaaa524ae6}{%
+           family={Teh},
+           familyi={T\bibinitperiod},
+           given={Je\bibnamedelima Sen},
+           giveni={J\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+        {{hash=bb2fcb99ddba660001305cc3ad020679}{%
+           family={Udovenko},
+           familyi={U\bibinitperiod},
+           given={Aleksei},
+           giveni={A\bibinitperiod}}}%
+        {{hash=03ebb954658194d4f7fe4cd6f9a1c295}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Cong},
+           giveni={C\bibinitperiod}}}%
+        {{hash=aa80130ebe9a6baa1e8939701b6ff1ac}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Leo},
+           giveni={L\bibinitperiod}}}%
+        {{hash=919b250a05c8b274c70b724ddcef345a}{%
+           family={Zhauniarovich},
+           familyi={Z\bibinitperiod},
+           given={Yury},
+           giveni={Y\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Cham}%
+      }
+      \list{publisher}{1}{%
+        {Springer Nature Switzerland}%
+      }
+      \strng{namehash}{78da58c085b7e56d197d94ceb741e3b0}
+      \strng{fullhash}{dce84a4379a5498d9b1188770e4b6d57}
+      \strng{fullhashraw}{dce84a4379a5498d9b1188770e4b6d57}
+      \strng{bibnamehash}{dce84a4379a5498d9b1188770e4b6d57}
+      \strng{authorbibnamehash}{dce84a4379a5498d9b1188770e4b6d57}
+      \strng{authornamehash}{78da58c085b7e56d197d94ceb741e3b0}
+      \strng{authorfullhash}{dce84a4379a5498d9b1188770e4b6d57}
+      \strng{authorfullhashraw}{dce84a4379a5498d9b1188770e4b6d57}
+      \strng{editorbibnamehash}{07eff4ca1fe58c54cbaa081bb99710b5}
+      \strng{editornamehash}{f00a6adf00128e264a87550ed104e5b3}
+      \strng{editorfullhash}{07eff4ca1fe58c54cbaa081bb99710b5}
+      \strng{editorfullhashraw}{07eff4ca1fe58c54cbaa081bb99710b5}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{A 5G TLS implementation vulnerability testing framework is proposed. By constructing a TLS vulnerability database using the public TLS security vulnerabilities, the framework can estimate vulnerabilities for the TLS implementation deployed in 5G core network and entity devices, based on the TLS version and TLS implementation library information obtained during the scanning. Multi-dimensional features of the interactive information of the TLS implementation and online machine-learning methods are used to build a model, thus being used to obtain the TLS implementation library information. The vulnerabilities are also tested by simulating the handshake process and sending customized interactive information.}
+      \field{booktitle}{Applied Cryptography and Network Security Workshops}
+      \field{isbn}{978-3-031-41181-6}
+      \field{title}{A Framework for TLS Implementation Vulnerability Testing in 5G}
+      \field{year}{2023}
+      \field{dateera}{ce}
+      \field{pages}{284\bibrangedash 298}
+      \range{pages}{15}
+    \endentry
+    \entry{Wu2022}{inbook}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=cf5ec2709a9969e9fc7c08d1ac2b8da2}{%
+           family={Wu},
+           familyi={W\bibinitperiod},
+           given={Tin-Yu},
+           giveni={T\bibinithyphendelim Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=13e1ff50941a9baee5b7bc6c5e4cd210}{%
+           family={Jie},
+           familyi={J\bibinitperiod},
+           given={Tey\bibnamedelima Fu},
+           giveni={T\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{5}{}{%
+        {{hash=efda5891fc3dc8392457a47bed5a6571}{%
+           family={Nicopolitidis},
+           familyi={N\bibinitperiod},
+           given={Petros},
+           giveni={P\bibinitperiod}}}%
+        {{hash=ab6faa07559cafc6ced64d3e023e1d64}{%
+           family={Misra},
+           familyi={M\bibinitperiod},
+           given={Sudip},
+           giveni={S\bibinitperiod}}}%
+        {{hash=1a1b5227d74de493790a3b6c9b393fb9}{%
+           family={Yang},
+           familyi={Y\bibinitperiod},
+           given={Laurence\bibnamedelima T.},
+           giveni={L\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+        {{hash=e81f9a095c75c7befa84cc4a25b3195d}{%
+           family={Zeigler},
+           familyi={Z\bibinitperiod},
+           given={Bernard},
+           giveni={B\bibinitperiod}}}%
+        {{hash=407a15b78f23597806a8ea1fea958670}{%
+           family={Ning},
+           familyi={N\bibinitperiod},
+           given={Zhaolng},
+           giveni={Z\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Cham}%
+      }
+      \list{publisher}{1}{%
+        {Springer International Publishing}%
+      }
+      \strng{namehash}{244c22093861674920393bf6ffbdd7dd}
+      \strng{fullhash}{244c22093861674920393bf6ffbdd7dd}
+      \strng{fullhashraw}{244c22093861674920393bf6ffbdd7dd}
+      \strng{bibnamehash}{244c22093861674920393bf6ffbdd7dd}
+      \strng{authorbibnamehash}{244c22093861674920393bf6ffbdd7dd}
+      \strng{authornamehash}{244c22093861674920393bf6ffbdd7dd}
+      \strng{authorfullhash}{244c22093861674920393bf6ffbdd7dd}
+      \strng{authorfullhashraw}{244c22093861674920393bf6ffbdd7dd}
+      \strng{editorbibnamehash}{aaf2e9149449a8b527018b7c3146457b}
+      \strng{editornamehash}{ea4b704a9127d55610935adfb3d409dc}
+      \strng{editorfullhash}{aaf2e9149449a8b527018b7c3146457b}
+      \strng{editorfullhashraw}{aaf2e9149449a8b527018b7c3146457b}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{5G technologies are envisaged supporting novel use-cases for vertical industries. All the verticals, however, originate numerous use scenarios with different needs that 5G networks have to sustain effectively in the future. At present, ``network slicing'' is the key research direction that has attracted a lot of attention and we therefore focus on the 5G network slicing security in the following. First, we introduce the technical background and architecture of 5G, explain the architecture of SDN/NFV and the threats to information security, and discuss the privacy of 5G. Besides spotlighting ``Network Slicing Security,'' including inter-slice and intra-slice security threats and harmonized resource between inter-domain slice segments, the final part also mentions security risks related to 5G network slicing and corresponding solutions identified by 3GPP.}
+      \field{booktitle}{Advances in Computing, Informatics, Networking and Cybersecurity: A Book Honoring Professor Mohammad S. Obaidat's Significant Scientific Contributions}
+      \field{isbn}{978-3-030-87049-2}
+      \field{title}{5G Network Slicing Security}
+      \field{year}{2022}
+      \field{dateera}{ce}
+      \field{pages}{755\bibrangedash 780}
+      \range{pages}{26}
+      \verb{doi}
+      \verb 10.1007/978-3-030-87049-2_28
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1007/978-3-030-87049-2_28
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1007/978-3-030-87049-2_28
+      \endverb
+    \endentry
+    \entry{Xiang2016}{book}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=3844102187eee3c3c63e59356b0117b7}{%
+           family={Xiang},
+           familyi={X\bibinitperiod},
+           given={Wei},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4ac471b84e6b8c3d15eb682cc39ccdd0}{%
+           family={Zheng},
+           familyi={Z\bibinitperiod},
+           given={Kan},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cada02a68f59df42ef9678d5d73027f9}{%
+           family={Shen},
+           familyi={S\bibinitperiod},
+           given={Xuemin},
+           giveni={X\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{e468424bdb80f180c078852114ee3316}
+      \strng{fullhash}{46f7ec01750e34504e451cb351844436}
+      \strng{fullhashraw}{46f7ec01750e34504e451cb351844436}
+      \strng{bibnamehash}{46f7ec01750e34504e451cb351844436}
+      \strng{authorbibnamehash}{46f7ec01750e34504e451cb351844436}
+      \strng{authornamehash}{e468424bdb80f180c078852114ee3316}
+      \strng{authorfullhash}{46f7ec01750e34504e451cb351844436}
+      \strng{authorfullhashraw}{46f7ec01750e34504e451cb351844436}
+      \field{sortinit}{X}
+      \field{sortinithash}{1965c258adceecf23ce3d67b05113442}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{5G mobile communications}
+      \field{year}{2016}
+      \verb{file}
+      \verb :C\:/Users/gille/OneDrive/Documents/GitHub/paper-research-methods-nl-24-25-rmdemeerleerdemoen/pdf-bronnen/978-3-319-34208-5.pdf:PDF
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
